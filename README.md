@@ -28,3 +28,25 @@ Dayline is a year planner with personal and shared calendars, goal tracking, and
 </p>
 
 </details>
+
+## Architecture
+
+Dayline is built with React, TypeScript and Effector.
+
+The backend runs on Node.js with Fastify and PostgreSQL.
+Authentication is handled by Keycloak via OpenID Connect.
+The API validates access tokens, enforces calendar permissions
+and manages persistent data and attachments.
+
+All services are orchestrated with Docker Compose.
+
+The GitHub Pages demo runs independently in guest mode
+using localStorage and IndexedDB.
+
+## Tech stack
+
+- **Frontend** — React, TypeScript, Effector, styled-components
+- **Backend** — Node.js, Fastify, PostgreSQL
+- **Authentication** — Keycloak, OpenID Connect, JWT
+- **Infrastructure** — Docker Compose, GitHub Actions
+- **Tooling** — Webpack, Storybook, Playwright, ESLint
