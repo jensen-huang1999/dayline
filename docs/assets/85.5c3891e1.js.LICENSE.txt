@@ -1,0 +1,14 @@
+/**
+ * @copyright 2015-present (c) commenthol
+ * @license ISC
+ */
+
+/**
+ * @copyright 2016 commenthol
+ * @license MIT
+ */
+
+/**
+ * @copyright 2016- (c) commenthol
+ * @license ISC
+ */
